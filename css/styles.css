@@ -1,3 +1,4 @@
+/* START OF Homepage page */
 /* Homepage Border Box */
 
 * {
@@ -21,7 +22,7 @@ body {
     padding: 40px 30px;
 }
 
-/* Nav Settings for Homepage AND Projects*/
+/* Nav Settings for ALL MY PAGES*/
 
 header {
     background: #D8F9FA;
@@ -40,7 +41,12 @@ header {
     margin-left: 20px;
 }
 
-/* Homepage Hero */
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link:focus {
+    color: #613E3D;
+}
+
+/* Homepage Hero Section */
 
 .hero {
     width: 100%;
@@ -63,7 +69,7 @@ header {
         0px 2px 8px rgba(0, 0, 0, 0.3);
 }
 
-/* Homepage Projects Section */
+/* Homepage Example Projects Section */
 
 .projects {
     background: #84D3FA;
@@ -76,9 +82,9 @@ header {
     padding: 60px 30px;
 }
 
-/* Section Title */
+/* Example Projects Section Title */
 .projects h2 {
-    font-weight: 600;      
+    font-weight: 600;
     font-size: 48px;
     letter-spacing: 0;
     color: #4B302F;
@@ -86,7 +92,7 @@ header {
     margin-bottom: 40px;
 }
 
-/* 3-column layout for homepage videos */
+/* 3-column layout for homepage videos (Homepage) */
 .video-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -115,6 +121,12 @@ header {
     display: block;
     border-radius: 0;
 }
+.video-card p {
+    font-family: 'Afacad', sans-serif;
+    font-size: 32px;
+    line-height: 1.6;
+    color: #4B302F;
+}
 
 /* Second <p>: Description */
 .video-card p:nth-of-type(2) {
@@ -125,7 +137,7 @@ header {
     text-align: left;
     line-height: 1.3;
     margin-bottom: 16px;
-    flex-grow: 1; 
+    flex-grow: 1;
 }
 
 /* Third <p>: Button Wrapper */
@@ -151,7 +163,7 @@ header {
     opacity: 0.85;
 }
 
-/* Homepage-About Me*/
+/* Homepage About Me Section */
 
 .about-me {
     background: #84AEFA;
@@ -163,16 +175,16 @@ header {
     margin: 0 auto;
     padding: 60px 30px;
     display: grid;
-    grid-template-columns: 1fr 1.2fr; 
+    grid-template-columns: 1fr 1.2fr;
     column-gap: 40px;
     row-gap: 24px;
     align-items: flex-start;
 }
 
-/* "About Me" heading */
+/* "About Me" heading (Homapage) */
 .about-me h2 {
     grid-column: 1 / -1;
-    font-weight: 700;             /* bold */
+    font-weight: 700;
     font-size: 64px;
     letter-spacing: -0.02em;
     color: #2F1E1D;
@@ -206,7 +218,7 @@ header {
     margin: 0 0 16px;
 }
 
-/* My Name (bolded) */
+/* My Name (bolded) to stick out */
 .about-me .about-name {
     font-weight: 700;
 }
@@ -233,7 +245,7 @@ header {
 /* Hompage and Projects Page Footer Style */
 
 footer {
-    background: #84D3FA;  /* homepage */
+    background: #84D3FA;  
     width: 100%;
 }
 
@@ -245,7 +257,7 @@ footer .section-inner {
 
 /* "Contact Email" heading */
 footer h2 {
-    font-weight: 700;     /* homepage */
+    font-weight: 700;     
     font-size: 64px;
     letter-spacing: -0.02em;
     color: #4B302F;
@@ -253,9 +265,9 @@ footer h2 {
     margin-bottom: 20px;
 }
 
-/* Footer text & "Follow my work..." */
+/* Footer text & Contact Text */
 footer p {
-    font-weight: 400;   /* homepage */
+    font-weight: 400;   
     font-size: 32px;
     letter-spacing: -0.02em;
     color: #4B302F;
@@ -263,9 +275,9 @@ footer p {
     margin-bottom: 14px;
 }
 
-/* "View More" button in footer (base) */
+/* "View More" button in footer section */
 footer .btn {
-    background: #4B302F;   /* homepage */
+    background: #4B302F;
     color: #FFFFFF;
     border: none;
     border-radius: 0;
@@ -296,7 +308,7 @@ footer .btn {
     margin: 0 auto 8px;
 }
 
-/* Social icons row */
+/* Social icons row in Footer Section */
 .socials {
     display: flex;
     justify-content: center;
@@ -309,10 +321,11 @@ footer .btn {
     width: 86px;
     height: 86px;
 }
+/* END OF Homepage page */
 
-/* Projects Page */
+/* START OF Projects Page */
 
-/* HERO on projects page */
+/* Hero section on projects page */
 .projects-page .hero {
     background: url("../images/IMG_4093 1.png") center/cover no-repeat;
     height: 600px;
@@ -334,7 +347,7 @@ footer .btn {
     text-shadow: 0px 4px 10px rgba(0, 0, 0, 0.4);
 }
 
-/* Brown description box */
+/* Brown description box for hero section */
 .projects-page .hero-box {
     width: 480px;
     min-height: 240px;
@@ -364,19 +377,19 @@ footer .btn {
 
 /* "All Projects" heading */
 .projects-page .projects-title {
-    font-weight: 700;        /* bold */
+    font-weight: 700;
     font-size: 64px;
-    letter-spacing: 0.03em;  /* 3% */
+    letter-spacing: 0.03em;
     color: #4B302F;
     text-align: center;
     margin-bottom: 40px;
 }
 
-/* Subheadings (Property Promotion, etc.) */
+/* Subheadings for the All Projects section */
 .projects-page .subcategory-title {
-    font-weight: 600;        /* semibold */
+    font-weight: 600;
     font-size: 48px;
-    letter-spacing: 0.03em;  /* 3% */
+    letter-spacing: 0.03em;
     color: #4B302F;
     text-align: left;
     margin: 50px 0 20px 0;
@@ -392,14 +405,12 @@ footer .btn {
     margin-top: 12px;
 }
 
-/* Projects Page Footer (difference) */
-
-/* Purple footer background on projects page only */
+/* Projects Page Footer */
 .projects-page footer {
     background: #84AEFA;
 }
 
-/* Footer text color on projects page */
+/* Footer text color on project page */
 .projects-page footer h2,
 .projects-page footer p,
 .projects-page footer .contact-footer-text {
@@ -417,6 +428,7 @@ footer .btn {
     letter-spacing: -0.02em;
     padding: 10px 26px;
 }
+
 /* Social icons on projects page footer */
 .projects-page .socials {
     display: flex;
@@ -428,5 +440,143 @@ footer .btn {
 .projects-page .socials svg {
     width: 86px;
     height: 86px;
-    fill: #FFFFFF;          /* keep icons white, not brown */
+    fill: #2F1E1D;
 }
+/* END OF Projects page */
+
+/* START OF About me page */
+
+/* Hero subtitle under the "About Me" */
+.hero .hero-subtitle {
+    display: block;
+    font-size: 40px;
+    font-weight: 400;
+    margin-top: 4px;
+}
+
+/* Hero image & text */
+.about-page .hero {
+    background: url("../images/About me hero.JPEG") center/cover no-repeat;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.about-page .hero-content h1 {
+    font-weight: 400;
+    font-size: 96px;
+    letter-spacing: -0.02em;
+    color: #FFFFFF;
+    text-shadow:
+        0px 4px 10px rgba(0, 0, 0, 0.5),
+        0px 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.about-page .hero-subtitle {
+    margin-top: 8px;
+    font-weight: 400;
+    font-size: 40px;
+    letter-spacing: -0.02em;
+    color: #FFFFFF;
+    text-shadow:
+        0px 4px 10px rgba(0, 0, 0, 0.5),
+        0px 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Introduction section for about me page */
+.about-intro {
+    background: #84AEFA;
+    width: 100%;
+}
+
+.about-intro .section-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 30px;
+}
+
+.about-intro h2 {
+    font-weight: 700;
+    font-size: 48px;
+    letter-spacing: -0.02em;
+    color: #2F1E1D;
+    margin-bottom: 24px;
+}
+
+.about-intro p {
+    font-weight: 400;
+    font-size: 24px;
+    letter-spacing: -0.02em;
+    color: #2F1E1D;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.about-intro .about-name {
+    font-weight: 700;
+}
+
+.about-intro-img {
+    width: 100%;
+    max-width: 506px;
+    height: auto;
+    display: block;
+}
+
+/* Background & Achievements section for about me section */
+.about-background {
+    background: #84D3FA;
+    width: 100%;
+}
+
+.about-background .section-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 30px;
+}
+
+.about-background h2 {
+    font-weight: 700;
+    font-size: 48px;
+    letter-spacing: -0.02em;
+    color: #4B302F;
+    margin-bottom: 24px;
+}
+
+.about-background p {
+    font-weight: 400;
+    font-size: 24px;
+    letter-spacing: -0.02em;
+    color: #4B302F;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.about-doc-img {
+    width: 100%;
+    max-width: 746px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+.video-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.video-grid {
+    align-items: stretch;
+}
+.video-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.video-card .btn {
+    margin-top: auto;
+}
+/* END OF About Me page */
