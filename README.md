@@ -1,0 +1,2 @@
+Aloha everyone, my name is Angelina Heikell and I am a content creator. Attached is my digital portfolio which includes a quick overview of my work on the homepage. A projects page with the project listings and links to some of the currently available videos. Finally, an about me page with a link to my most recent work. I hope you get to learn more about me!
+Here is the link to my digital portfolio: https://aeh6105-hub.github.io/Angelina-Heikell-Creative-Portfolio/
